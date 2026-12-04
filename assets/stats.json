@@ -1,0 +1,42 @@
+{
+  "github": {
+    "repos": 26,
+    "followers": 16,
+    "stars": 20,
+    "langs": [
+      [
+        "JavaScript",
+        26.4
+      ],
+      [
+        "HTML",
+        26.0
+      ],
+      [
+        "TypeScript",
+        24.0
+      ],
+      [
+        "Python",
+        8.6
+      ],
+      [
+        "TeX",
+        7.6
+      ],
+      [
+        "C++",
+        4.5
+      ]
+    ]
+  },
+  "leetcode": {
+    "solved": 640,
+    "easy": 232,
+    "medium": 270,
+    "hard": 138,
+    "streak": 119,
+    "active": 267
+  },
+  "updated": "05 Dec 2026"
+}

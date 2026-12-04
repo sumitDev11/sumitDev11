@@ -25,41 +25,42 @@ SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-s
 
 NAME = "Sumit Kumar"
 ROLES = [
-    "Backend Engineer",
-    "Java · Spring Boot Developer",
-    "Python · FastAPI Engineer",
-    "Shipped for DRDO · AAI · NICSI",
-    "Let's build cool things",
+    "Full-Stack Developer",
+    "AI · GenAI · Agentic AI Engineer",
+    "Spring Boot · Node · Next.js",
+    "DSA in C++ · 640+ solved",
+    "Ex-Intern @ DRDO · AAI · NICSI",
 ]
 INFO = [
     ("location", "Delhi, India"),
-    ("education", "B.Tech CSE · GGSIPU · CGPA 8.2"),
-    ("focus", "Spring Boot · Microservices @ NICSI"),
-    ("shipped", "26 public repos · 3 govt. orgs"),
-    ("status", "Open to SWE roles · 2027"),
+    ("education", "B.Tech CSE · GGSIPU · 2027"),
+    ("focus", "Full-Stack + AI Engineering"),
+    ("interned", "DRDO · AAI · MeitY-NICSI"),
+    ("status", "Open to SWE / AI roles · 2027"),
 ]
-SKILLS = ["Java", "Spring Boot", "Python", "FastAPI", "TypeScript", "Node.js",
-          "React", "PostgreSQL", "Redis", "Docker", "C++", "Git"]
+SKILLS = ["Java", "Spring Boot", "Node.js", "React", "Next.js", "Python",
+          "FastAPI", "GenAI", "Agentic AI", "PostgreSQL", "Docker", "C++"]
 
+# Design system: GitHub dark #0D1117 · emerald #00FF9C · blue #2F81F7
 THEMES = {
     "dark": dict(
-        bg="#030712", panel="#0F172A", panel_op=0.62, pill="#111C33",
-        border="rgba(255,255,255,0.08)", border_hi="rgba(255,255,255,0.14)",
-        text="#F8FAFC", muted="#94A3B8", faint="#64748B",
-        acc=["#7C3AED", "#22D3EE", "#10B981"],
-        ascii=["#67E8F9", "#A78BFA", "#22D3EE", "#6EE7B7"],
-        blobs=["#2563EB", "#7C3AED", "#10B981"], blob_op=0.20,
+        bg="#0D1117", panel="#161B22", panel_op=0.72, pill="#1C2330",
+        border="rgba(240,246,252,0.08)", border_hi="rgba(240,246,252,0.14)",
+        text="#E6EDF3", muted="#8B949E", faint="#6E7681",
+        acc=["#2F81F7", "#22D3EE", "#00FF9C"],
+        ascii=["#00FF9C", "#2F81F7", "#22D3EE", "#00FF9C"],
+        blobs=["#2F81F7", "#00FF9C", "#1F6FEB"], blob_op=0.13,
         glow=1.4, glow_op=0.9, shadow="#000000", shadow_op=0.55,
         noise_op=0.06, reflect_op=0.07, glare_op=0.06, scan_op=0.06, particle_op=0.8,
         lines_op=0.22, vignette_op=0.55,
     ),
     "light": dict(
-        bg="#FFFFFF", panel="#F8FAFC", panel_op=0.85, pill="#FFFFFF",
-        border="rgba(15,23,42,0.08)", border_hi="rgba(15,23,42,0.14)",
-        text="#0F172A", muted="#475569", faint="#94A3B8",
-        acc=["#2563EB", "#06B6D4", "#10B981"],
-        ascii=["#2563EB", "#06B6D4", "#2563EB", "#0EA5E9"],
-        blobs=["#3B82F6", "#8B5CF6", "#10B981"], blob_op=0.10,
+        bg="#FFFFFF", panel="#F6F8FA", panel_op=0.85, pill="#FFFFFF",
+        border="rgba(31,35,40,0.08)", border_hi="rgba(31,35,40,0.15)",
+        text="#1F2328", muted="#59636E", faint="#8C959F",
+        acc=["#0969DA", "#0598BC", "#1A7F37"],
+        ascii=["#0969DA", "#0598BC", "#1A7F37", "#0969DA"],
+        blobs=["#0969DA", "#2DA44E", "#54AEFF"], blob_op=0.09,
         glow=0.7, glow_op=0.4, shadow="#0F172A", shadow_op=0.10,
         noise_op=0.035, reflect_op=0.55, glare_op=0.5, scan_op=0.05, particle_op=0.5,
         lines_op=0.10, vignette_op=0.35,
@@ -92,8 +93,8 @@ def build(theme_name, ascii_lines, photo_b64):
     a = o.append
 
     a(f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {W} {H}" '
-      f'width="{W}" height="{H}" role="img" aria-label="{NAME}: Backend Engineer · Java · Python · SQL">')
-    a(f'<title>{NAME}: Backend Engineer</title>')
+      f'width="{W}" height="{H}" role="img" aria-label="{NAME}: Full-Stack and AI Engineer">')
+    a(f'<title>{NAME}: Full-Stack &amp; AI Engineer</title>')
 
     # ------------------------------------------------------------------ defs
     a('<defs>')
@@ -273,7 +274,7 @@ def build(theme_name, ascii_lines, photo_b64):
       f'<rect x="{cx0}" y="{cy0}" width="{PW - 28}" height="34" rx="10" fill="{t["panel"]}" fill-opacity=".78" stroke="{t["border_hi"]}"/>'
       f'<circle cx="{cx0 + 18}" cy="{cy0 + 17}" r="4" fill="{acc[2]}"><animate attributeName="r" values="4;6;4" dur="1.6s" repeatCount="indefinite"/></circle>'
       f'<text x="{cx0 + 32}" y="{cy0 + 22}" font-family="{MONO}" font-size="13" fill="{t["text"]}">sumit.kumar '
-      f'<tspan fill="{t["muted"]}">· backend · delhi</tspan></text></g>')
+      f'<tspan fill="{t["muted"]}">· full-stack · AI</tspan></text></g>')
 
     # social icons
     a(f'<line x1="{LX}" y1="526" x2="{LX + LW}" y2="526" stroke="{t["border"]}"/>')

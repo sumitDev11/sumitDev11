@@ -16,9 +16,9 @@ from build_hero import MONO, SANS, THEMES, rperim
 
 W, H, R = 1000, 420, 24
 PEAKS = [  # (bar index, date, org, line 2)
-    (11, "SEP 2025", "DRDO · SSPL", "live FFT signal tool · −35% analysis time"),
-    (32, "JUN 2026", "Airports Authority of India", "XGBoost fare API · R² 0.973 · <100 ms"),
-    (53, "JUL 2026", "NICSI", "govt. project monitoring · RBAC × 4 roles"),
+    (11, "SEP–OCT 2025", "DRDO · SSPL", "magnetic analyzer · FFT · SNR · PyQt5"),
+    (32, "SUMMER 2026", "Airports Authority of India", "FareLens · XGBoost + SHAP · FastAPI"),
+    (53, "JUL–SEP 2026", "MeitY · NICSI", "project monitoring · Spring Boot · React"),
 ]
 NBARS = 64
 SX0, SX1, BASE = 44, 956, 362
@@ -162,7 +162,7 @@ def build(theme_name):
     # axis
     a(f'<text x="{SX0}" y="{BASE + 24}" font-family="{MONO}" font-size="11.5" fill="{t["faint"]}">signals · FFT · PyQt5</text>')
     a(f'<text x="{W / 2}" y="{BASE + 24}" font-family="{MONO}" font-size="11.5" fill="{t["faint"]}" text-anchor="middle">ML · FastAPI · PostgreSQL</text>')
-    a(f'<text x="{SX1}" y="{BASE + 24}" font-family="{MONO}" font-size="11.5" fill="{t["faint"]}" text-anchor="end">Spring Boot · React · microservices →</text>')
+    a(f'<text x="{SX1}" y="{BASE + 24}" font-family="{MONO}" font-size="11.5" fill="{t["faint"]}" text-anchor="end">Spring Boot · Next.js · GenAI →</text>')
     a('</g>')
 
     per = rperim(W - 1, H - 1, R)
