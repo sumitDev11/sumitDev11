@@ -1,25 +1,13 @@
 <!-- ╔══════════════════ HEADER ══════════════════╗ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0B3D2E,100:00FF9C&height=240&section=header&text=Sumit%20Kumar&fontSize=66&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=From%20magnetic-field%20signals%20to%20microservices&descAlignY=56&descSize=19&descColor=C9D1D9"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/hero-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/hero-light.svg"/>
+  <img width="100%" alt="Sumit Kumar: Backend Engineer · Java · Python · SQL · shipped for DRDO, AAI and NICSI" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/hero-dark.svg"/>
+</picture>
 
-</div>
-
-<table align="center">
-<tr>
-<td align="center" width="40%">
-  <img src="./assets/avatar.svg" width="270" alt="Sumit Kumar"/>
-</td>
-<td width="60%">
-
-<h3>Hey there <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="28"/> I'm Sumit</h3>
-
-<p>Backend Engineer · Java · Python · SQL<br/>
-Shipped software for <b>DRDO</b>, <b>AAI</b> &amp; <b>NICSI</b></p>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2200&pause=700&color=00FF9C&multiline=true&repeat=true&width=420&height=110&lines=%3E+booting+sumit_kumar.exe...;%3E+loading+Java+%C2%B7+Python+%C2%B7+SQL+%E2%9C%93;%3E+linking+DRDO+%C2%B7+AAI+%C2%B7+NICSI+%E2%9C%93;%3E+status%3A+open+to+SWE+roles+%5BONLINE%5D"/>
-
-<br/>
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/sumit-kumar-64484a2b2/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://sumitkumar-website.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00FF9C"/></a>
@@ -32,9 +20,7 @@ Shipped software for <b>DRDO</b>, <b>AAI</b> &amp; <b>NICSI</b></p>
 <img src="https://komarev.com/ghpvc/?username=sumitDev11&label=Profile%20Views&color=00FF9C&style=flat-square"/>
 <img src="https://img.shields.io/github/followers/sumitDev11?label=Followers&style=flat-square&color=00FF9C"/>
 
-</td>
-</tr>
-</table>
+</div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
