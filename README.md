@@ -12,17 +12,14 @@
   <img width="100%" alt="Sumit Kumar: Full-Stack and AI Engineer" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/hero-dark.svg"/>
 </picture>
 
-### Software Engineer · Full-Stack & AI Developer · GenAI & Agentic AI · Ex-Intern @ DRDO, AAI & MeitY-NICSI · CSE '27
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/headline-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/headline-light.svg"/><img width="100%" alt="Software Engineer / Full-Stack & AI Developer / GenAI & Agentic AI. Ex-intern at DRDO, AAI and MeitY-NICSI. CSE '27. Open to SWE / AI roles, 2027." src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/headline-dark.svg"/></picture>
 
-*Turning complex problems into scalable, intelligent and reliable software systems.*
+<a href="https://sumitkumar-website.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/btn-portfolio-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/btn-portfolio-light.svg"/><img width="19%" alt="Portfolio" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/btn-portfolio-dark.svg"/></picture></a>
+<a href="https://www.linkedin.com/in/sumit-kumar-64484a2b2/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/btn-linkedin-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/btn-linkedin-light.svg"/><img width="19%" alt="LinkedIn" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/btn-linkedin-dark.svg"/></picture></a>
+<a href="https://leetcode.com/u/_sumitrajput/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/btn-leetcode-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/btn-leetcode-light.svg"/><img width="19%" alt="LeetCode" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/btn-leetcode-dark.svg"/></picture></a>
+<a href="https://x.com/AIDev_Sumit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/btn-x-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/btn-x-light.svg"/><img width="19%" alt="X (Twitter)" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/btn-x-dark.svg"/></picture></a>
+<a href="mailto:sumitkumar112206@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/btn-email-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/btn-email-light.svg"/><img width="19%" alt="Email" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/btn-email-dark.svg"/></picture></a>
 
-<a href="https://sumitkumar-website.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00FF9C" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/sumit-kumar-64484a2b2/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://leetcode.com/u/_sumitrajput/"><img src="https://img.shields.io/badge/LeetCode-640%2B_solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-<a href="https://x.com/AIDev_Sumit"><img src="https://img.shields.io/badge/X-@AIDev__Sumit-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<a href="mailto:sumitkumar112206@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-2F81F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-<img src="https://img.shields.io/badge/STATUS-OPEN_TO_SWE_%2F_AI_ROLES_%C2%B7_2027-00FF9C?style=flat-square&labelColor=0D1117" alt="Open to SWE and AI roles, 2027"/>
 
 </div>
 
@@ -50,7 +47,6 @@
   <img width="100%" alt="GET /v1/engineers/sumitDev11 returns 200 OK: Sumit Kumar, Full-Stack Developer and AI/GenAI Engineer in Delhi; B.Tech CSE at GTB4CEC, GGSIPU (CGPA 8.2, 2027); interned at DRDO, AAI and MeitY-NICSI; languages Java, Python, C++, TypeScript, JavaScript, C, SQL; AI/ML GenAI, Agentic AI, RAG, NLP embeddings, LSTMs, vector DBs, XGBoost, SHAP; backend Spring Boot, Node.js, Express, FastAPI, Django; frontend React, Next.js, Redux, Tailwind; databases PostgreSQL, MySQL, MongoDB, Redis, SQLite, pgvector; DSA in C++ with 640+ LeetCode problems; open to work." src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/about-api-dark.svg"/>
 </picture>
 
-> From **scientific signal processing at DRDO** to **AI airfare prediction at AAI**, **government enterprise systems at MeitY-NICSI** and my own **GenAI products**: I turn fuzzy requirements into clean APIs, reliable services and intelligent features. **Open to SWE, Full-Stack and AI/ML roles for 2027.**
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="32" align="top" alt=""/> Professional Experience
 
