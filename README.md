@@ -1,42 +1,196 @@
-# 💫 About Me:
-👨‍💻 Full-Stack Web Developer | Passionate about building scalable and responsive web apps.<br><br>🚀 Exploring AI/ML | Currently learning Machine Learning to integrate intelligence into apps.<br><br>📱 App Developer | Creating cross-platform mobile experiences with modern tech stacks.<br><br>💡 Open Source Enthusiast | Actively contributing to projects and always eager to collaborate.<br><br>🎯 Lifelong Learner | Constantly leveling up with DSA, system design, and new frameworks.
+<!-- ═══════════════ HEADER ═══════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:2F81F7&height=230&section=header&text=Sumit%20Kumar&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Turning%20unclear%20requirements%20into%20reliable%20backends&descAlignY=56&descSize=18" width="100%"/>
+</p>
 
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=700&lines=Backend+Engineer+%C2%B7+Java+%C2%B7+Python+%C2%B7+SQL;Shipped+software+for+DRDO%2C+AAI+%26+NICSI;Sub-100ms+ML+APIs+%C2%B7+5-service+microservices;Open+to+SWE+roles+%E2%80%94+Class+of+2027" alt="Typing SVG"/>
+  </a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/sumit-kumar-64484a2b2) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/AIDev_Sumit) 
-<div align="left">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/hackerrank/default.svg" width="52" height="40" alt="hackerrank logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="whatsapp logo"  />
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=2F81F7"/></a>
+  <a href="https://leetcode.com/YOUR_LEETCODE"><img src="https://img.shields.io/badge/LeetCode-500%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+  <a href="mailto:sumitkumar112206@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=2F81F7&label=PROFILE+VIEWS"/>
+</p>
 
-###
+```bash
+sumit@delhi:~$ whoami
+> Sumit Kumar · Final-year B.Tech CSE · GGSIPU (2027) · CGPA 8.2
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)  ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) !![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=sumitDev11&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=sumitDev11&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sumitDev11&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+sumit@delhi:~$ cat status.txt
+> 🟢 Software Developer Intern @ NICSI  |  Open to Software Engineer roles
+```
 
----
-[![](https://visitcount.itsvg.in/api?id=sumitDev11&icon=0&color=0)](https://visitcount.itsvg.in)
+<!-- ═══════════════ ABOUT ═══════════════ -->
+## `$ cat SumitKumar.java`
 
+```java
+public class SumitKumar implements Engineer {
 
+    private final String   base       = "Delhi, India";
+    private final String[] languages  = { "Java", "Python", "SQL", "TypeScript", "C++" };
+    private final String[] focus      = { "Backend APIs", "Microservices", "ML model serving" };
+    private final String[] shippedFor = { "DRDO", "Airports Authority of India", "NICSI" };
 
+    @Override
+    public String approach() {
+        return "Clarify the requirement → design the API → test it → document the handover";
+    }
 
-###
-<div align="center">
-  <img src="https://profile-counter.glitch.me/sumitDev11/count.svg?"  />
-</div>
+    public boolean isHiring(Company c) {
+        return c.needs("Software Engineer") && c.batch() == 2027;   // ping me 📬
+    }
+}
+```
 
+<!-- ═══════════════ EXPERIENCE ═══════════════ -->
+## `$ cat experience.log`
 
-### 🐍 Contribution Snake
-<img src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/output/snake.svg" alt="Snake animation" />
-###
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+```mermaid
+timeline
+    title Where my code has run
+    Sep 2025 : DRDO · SSPL : Live FFT signal tool (Python, PyQt5)
+    Jun 2026 : Airports Authority of India : Airfare prediction API (XGBoost, FastAPI)
+    Jul 2026 : NICSI : Govt. project monitoring system (Spring Boot, React)
+```
+
+| 🏛️ Organization | 👥 Built for | ⚙️ What I shipped | 📈 Impact |
+|---|---|---|---|
+| **DRDO (SSPL)** | Scientists reading magnetic-field signals | Live FFT desktop tool, sensor filtering scripts, automated report export | ![](https://img.shields.io/badge/analysis_time-−35%25-2F81F7?style=flat-square) ![](https://img.shields.io/badge/SNR-+25--30%25-2F81F7?style=flat-square) |
+| **AAI** | Airfare analysts | XGBoost model on 300K+ flight records, served via FastAPI to a React dashboard | ![](https://img.shields.io/badge/latency-%3C100ms-2F81F7?style=flat-square) ![](https://img.shields.io/badge/R%C2%B2-0.973-2F81F7?style=flat-square) |
+| **NICSI** | PMC, project managers, OAs, finance | Role-based access for 4 user groups, vendor-billing screens and APIs | ![](https://img.shields.io/badge/user_roles-4-2F81F7?style=flat-square) ![](https://img.shields.io/badge/status-in_production_dev-2ea043?style=flat-square) |
+
+<!-- ═══════════════ PROJECTS ═══════════════ -->
+## `$ ls ./featured-projects`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧳 HireHeaven
+**Job portal built on 5 microservices**
+
+- Auth, user, job, payment and utils services, each in Docker
+- JWT roles for job seekers and recruiters
+- Redis reset tokens that expire in 15 min
+- Razorpay subscriptions and QStash email queue
+- Gemini resume analysis with backoff retries
+
+![TS](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+[**Code**](#) · [**Live Demo**](#)
+
+</td>
+<td width="50%" valign="top">
+
+### ✈️ FareLens
+**Flight fare prediction platform**
+
+- FastAPI backend for a 4-person team
+- Predictions, price history, watchlists and alerts
+- JWT auth, rate limiting, Alembic migrations
+- APScheduler for scheduled data refreshes
+- **59 pytest tests** keeping it honest
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Postgres](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![pytest](https://img.shields.io/badge/-pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+[**Code**](#) · [**Live Demo**](#)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>🔍 Peek inside HireHeaven's architecture</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+    C([Client]) --> AUTH[Auth]
+    C --> USER[User]
+    C --> JOB[Job]
+    C --> PAY[Payment]
+    C --> UTIL[Utils]
+    AUTH --> R[(Redis)]
+    AUTH & USER & JOB & PAY --> DB[(PostgreSQL)]
+    PAY --> RZ{{Razorpay}}
+    UTIL --> Q[[QStash Queue]] --> E([Email])
+```
+
+</details>
+
+<!-- ═══════════════ PRINCIPLES ═══════════════ -->
+## `$ cat how-i-build.md`
+
+> 🧭 **Requirements first.** Each internship began with fuzzy asks, and I turn them into clear APIs.  
+> 🛡️ **Fail gracefully.** Retries with backoff beat error pages.  
+> 🧪 **Test what matters.** 59 tests on FareLens, plus API testing in Postman.  
+> 📝 **Leave a trail.** Every feature I hand over comes with documentation.
+
+<!-- ═══════════════ STACK ═══════════════ -->
+## `$ ./stack --list`
+
+<p align="center">
+  <b>Languages</b><br/>
+  <img src="https://skillicons.dev/icons?i=java,py,cpp,c,js,ts,html,css&theme=dark"/><br/><br/>
+  <b>Frameworks</b><br/>
+  <img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,express,react,nextjs&theme=dark"/><br/><br/>
+  <b>Data & DevOps</b><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase,docker,git,postman&theme=dark"/>
+</p>
+
+<!-- ═══════════════ STATS ═══════════════ -->
+## `$ git log --stats`
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true"/>
+</p>
+
+<details>
+<summary><b>🧩 LeetCode grind (500+ solved)</b></summary>
+<br/>
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE?theme=dark&font=Fira%20Code&ext=heatmap"/>
+</p>
+</details>
+
+<!-- ═══════════════ SNAKE ═══════════════ -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg"/>
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg"/>
+  </picture>
+</p>
+
+<!-- ═══════════════ ACHIEVEMENTS ═══════════════ -->
+## `$ cat achievements.txt`
+
+- 🥇 **Top 10 / 100+ teams** at Hack Arena, IIIT Delhi
+- 🧩 **500+ LeetCode** problems solved
+- 📜 **Oracle Certified Foundations Associate, Agentic AI** (2026)
+- 🎓 IBM SkillsBuild Front-End Web Dev · AWS Solutions Architecture Job Simulation
+
+```bash
+sumit@delhi:~$ echo "Thanks for visiting! Let's build something reliable."
+```
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,50:1F6FEB,100:0D1117&height=120&section=footer" width="100%"/>
+</p>
