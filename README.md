@@ -92,13 +92,11 @@ public class SumitKumar implements Engineer {
 <!-- ╔══════════════════ EXPERIENCE ══════════════════╗ -->
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="34"/> Experience <sub><code>$ cat experience.log</code></sub></h2>
 
-```mermaid
-timeline
-    title Where my code has run
-    Sep 2025 : DRDO · SSPL : Live FFT signal tool
-    Jun 2026 : Airports Authority of India : Airfare prediction API
-    Jul 2026 : NICSI : Govt. project monitoring system
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/signal-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/signal-light.svg"/>
+  <img width="100%" alt="Career spectrum: DRDO (Sep 2025) → Airports Authority of India (Jun 2026) → NICSI (Jul 2026)" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/signal-dark.svg"/>
+</picture>
 
 <table>
 <tr>
@@ -145,8 +143,8 @@ timeline
 <!-- ╔══════════════════ PROJECTS ══════════════════╗ -->
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="34"/> Featured Projects <sub><code>$ ls ./projects</code></sub></h2>
 
-<!-- HireHeaven -->
-<a href="https://github.com/sumitDev11/HireHeaven"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0D1117,100:00FF9C&height=100&section=header&text=HireHeaven&fontSize=38&fontColor=ffffff&fontAlignY=42&desc=Job%20Portal%20%C2%B7%205%20Dockerized%20Microservices&descAlignY=75&descSize=15"/></a>
+<!-- HireHaven -->
+<a href="https://github.com/sumitDev11/HireHaven"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0D1117,100:00FF9C&height=100&section=header&text=HireHaven&fontSize=38&fontColor=ffffff&fontAlignY=42&desc=Job%20Portal%20%C2%B7%205%20Dockerized%20Microservices&descAlignY=75&descSize=15"/></a>
 
 <div align="center">
 
@@ -188,7 +186,7 @@ flowchart LR
 
 </details>
 
-<p align="center"><a href="https://github.com/sumitDev11/HireHeaven"><b>💻 Code</b></a> · <a href="#"><b>🌐 Live Demo</b></a></p>
+<p align="center"><a href="https://github.com/sumitDev11/HireHaven"><b>💻 Code</b></a> · <a href="https://hire-haven-ten.vercel.app"><b>🌐 Live Demo</b></a></p>
 
 <!-- FareLens -->
 <a href="https://github.com/sumitDev11/FareLens"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0D1117,100:2F81F7&height=100&section=header&text=FareLens&fontSize=38&fontColor=ffffff&fontAlignY=42&desc=Flight%20Fare%20Prediction%20Platform&descAlignY=75&descSize=15"/></a>
@@ -228,7 +226,7 @@ flowchart LR
 
 </details>
 
-<p align="center"><a href="https://github.com/sumitDev11/FareLens"><b>💻 Code</b></a> · <a href="#"><b>🌐 Live Demo</b></a></p>
+<p align="center"><a href="https://github.com/sumitDev11/FareLens"><b>💻 Code</b></a></p>
 
 <!-- More repos as image cards -->
 <h3 align="center">📂 More on my GitHub</h3>
