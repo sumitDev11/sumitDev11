@@ -44,13 +44,13 @@
   <img width="100%" alt="Animated developer workstation: code, AI network graph, FFT spectrum, Docker services" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/about-dark.svg"/>
 </picture>
 
-I'm a final-year **Computer Science & Engineering** undergraduate at **GGSIPU**, building **full-stack products and AI systems**: from Spring Boot and Node.js backends to React / Next.js frontends, and from classical ML to **Generative and Agentic AI**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/about-api-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/about-api-light.svg"/>
+  <img width="100%" alt="GET /v1/engineers/sumitDev11 returns 200 OK: Sumit Kumar, Full-Stack Developer and AI/GenAI Engineer in Delhi; B.Tech CSE at GTB4CEC, GGSIPU (CGPA 8.2, 2027); interned at DRDO, AAI and MeitY-NICSI; languages Java, Python, C++, TypeScript, JavaScript, C, SQL; AI/ML GenAI, Agentic AI, RAG, NLP embeddings, LSTMs, vector DBs, XGBoost, SHAP; backend Spring Boot, Node.js, Express, FastAPI, Django; frontend React, Next.js, Redux, Tailwind; databases PostgreSQL, MySQL, MongoDB, Redis, SQLite, pgvector; DSA in C++ with 640+ LeetCode problems; open to work." src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/about-api-dark.svg"/>
+</picture>
 
-I've shipped software in four very different settings: **scientific signal processing at DRDO**, **AI-powered airfare prediction at the Airports Authority of India**, **government project-management systems at MeitY-NICSI**, and my own **GenAI products** for recruitment and interview prep.
-
-I solve DSA problems in **C++** (640+ on LeetCode), think in system design, and like turning fuzzy requirements into clean APIs and reliable services.
-
-> **Currently open to** Software Engineering, Full-Stack Development and AI/ML roles for **2027**.
+> From **scientific signal processing at DRDO** to **AI airfare prediction at AAI**, **government enterprise systems at MeitY-NICSI** and my own **GenAI products**: I turn fuzzy requirements into clean APIs, reliable services and intelligent features. **Open to SWE, Full-Stack and AI/ML roles for 2027.**
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="32" align="top" alt=""/> Professional Experience
 
@@ -359,10 +359,10 @@ flowchart LR
 
 | Area | Stack |
 |---|---|
-| **AI · GenAI · Agentic AI** | Generative AI, Agentic AI, LLM apps with Gemini, prompt engineering, scikit-learn, XGBoost, SHAP |
-| **Backend** | Java · Spring Boot · Spring Cloud Gateway, Node.js · Express, Python · FastAPI |
+| **AI · GenAI · Agentic AI** | Generative AI, Agentic AI, RAG, NLP embeddings, vector DBs (pgvector), LSTMs, LLM apps with Gemini, prompt engineering, scikit-learn, XGBoost, SHAP |
+| **Backend** | Java · Spring Boot · Spring Cloud Gateway, Node.js · Express, Python · FastAPI · Django |
 | **Frontend** | React, Next.js, Redux, Tailwind CSS, Material UI, Shadcn UI, AG Grid |
-| **Data** | PostgreSQL, MySQL, MongoDB, SQLite · Redis / Upstash · RabbitMQ / QStash · NumPy, Pandas |
+| **Data** | PostgreSQL + pgvector, MySQL, MongoDB, SQLite · Redis / Upstash · RabbitMQ / QStash · NumPy, Pandas |
 | **Auth & Integrations** | JWT, BCrypt, RBAC, Clerk · Razorpay · Brevo, Resend, JavaMailSender · Cloudinary |
 | **Cloud & DevOps** | Docker, Linux, Git · Vercel, Render, Railway, Supabase, Neon · Maven, npm, Vite |
 | **Testing** | pytest, Postman, Playwright |
