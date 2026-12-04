@@ -63,8 +63,8 @@
 </g>
 <line x1="406" y1="236" x2="406" y2="300" stroke="rgba(240,246,252,0.08)"/>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.65s" dur=".6s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 6" to="0 0" begin="1.65s" dur=".6s" fill="freeze"/>
-<text x="687" y="266" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="-1" fill="url(#acc)" text-anchor="middle">1,517</text>
-<text x="687" y="292" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#8B949E" text-anchor="middle">applicants · NICSI pick</text>
+<text x="687" y="266" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="-1" fill="url(#acc)" text-anchor="middle">Top 10</text>
+<text x="687" y="292" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#8B949E" text-anchor="middle">across India · NICSI pick</text>
 </g>
 <line x1="594" y1="236" x2="594" y2="300" stroke="rgba(240,246,252,0.08)"/>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.80s" dur=".6s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 6" to="0 0" begin="1.80s" dur=".6s" fill="freeze"/>

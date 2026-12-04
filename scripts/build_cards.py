@@ -19,7 +19,7 @@ NUMBERS = [  # value, label   (LeetCode figures verified from the public profile
     ("640+", "LeetCode solved · C++"),
     ("119", "day max streak"),
     ("3", "govt. internships"),
-    ("1,517", "applicants · NICSI pick"),
+    ("Top 10", "across India · NICSI pick"),
     ("2027", "B.Tech CSE graduate"),
 ]
 

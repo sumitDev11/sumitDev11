@@ -28,15 +28,21 @@
 
 <br/>
 
-## `01` Engineering Impact
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="32" align="top" alt=""/> Engineering Impact
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/impact-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/impact-light.svg"/>
-  <img width="100%" alt="Four domains: defence research (DRDO), aviation tech (AAI), government enterprise (NICSI), AI products. 640+ LeetCode, 119-day streak, 3 govt internships, selected from 1,517 applicants, graduating 2027" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/impact-dark.svg"/>
+  <img width="100%" alt="Four domains: defence research (DRDO), aviation tech (AAI), government enterprise (NICSI), AI products. 640+ LeetCode, 119-day streak, 3 govt internships, selected among the top 10 students across India for NICSI, graduating 2027" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/impact-dark.svg"/>
 </picture>
 
-## `02` About Me
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Technologist%20Light%20Skin%20Tone.png" width="32" align="top" alt=""/> About Me
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/about-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/about-light.svg"/>
+  <img width="100%" alt="Animated developer workstation: code, AI network graph, FFT spectrum, Docker services" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/about-dark.svg"/>
+</picture>
 
 I'm a final-year **Computer Science & Engineering** undergraduate at **GGSIPU**, building **full-stack products and AI systems**: from Spring Boot and Node.js backends to React / Next.js frontends, and from classical ML to **Generative and Agentic AI**.
 
@@ -46,7 +52,7 @@ I solve DSA problems in **C++** (640+ on LeetCode), think in system design, and 
 
 > **Currently open to** Software Engineering, Full-Stack Development and AI/ML roles for **2027**.
 
-## `03` Professional Experience
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="32" align="top" alt=""/> Professional Experience
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/signal-dark.svg"/>
@@ -58,7 +64,7 @@ I solve DSA problems in **C++** (640+ on LeetCode), think in system design, and 
 <tr><td>
 
 #### NICSI: National Informatics Centre Services Inc. · MeitY
-**AI & Full-Stack Development Intern** · `Jul 2026 – Sep 2026` · Government PSU · *selected from 1,517 applicants*
+**AI & Full-Stack Development Intern** · `Jul 2026 – Sep 2026` · Government PSU · *one of the top 10 students selected across India*
 
 - Built backend **REST APIs in Java / Spring Boot** and frontend modules in **React** for a government **Project Monitoring & Management System**
 - Implemented **role-based access workflows**, plus **vendor billing, hold calculation and pending-payment** features
@@ -66,7 +72,14 @@ I solve DSA problems in **C++** (640+ on LeetCode), think in system design, and 
 - Contributed to **ERP 2.0** backend modules: authentication and master data
 - Wrote technical documentation and system-design specifications
 
-`Java` `Spring Boot` `React` `PostgreSQL` `REST` `JWT` `Redis` `Docker`
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white" alt="Spring Boot"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/REST-FF6C37?style=flat&logo=postman&logoColor=white" alt="REST"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker"/>
 
 </td></tr>
 <tr><td>
@@ -78,7 +91,13 @@ I solve DSA problems in **C++** (640+ on LeetCode), think in system design, and 
 - Built prediction and price-history APIs, **JWT auth, watchlists and price alerts**
 - Added **SHAP explainability**, **PostgreSQL** storage, scheduled data refresh (APScheduler) and email notifications
 
-`Python` `FastAPI` `XGBoost` `SHAP` `React` `PostgreSQL` `APScheduler`
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat" alt="XGBoost"/>
+<img src="https://img.shields.io/badge/SHAP-8A2BE2?style=flat" alt="SHAP"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/APScheduler-306998?style=flat" alt="APScheduler"/>
 
 </td></tr>
 <tr><td>
@@ -90,7 +109,12 @@ I solve DSA problems in **C++** (640+ on LeetCode), think in system design, and 
 - Added **real-time plotting** and automated CSV export and reporting; runs on Windows and Linux
 - Worked under the guidance of DRDO scientists
 
-`Python` `PyQt5` `NumPy` `SciPy` `FFT` `Signal Processing`
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/PyQt5-41CD52?style=flat&logo=qt&logoColor=white" alt="PyQt5"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white" alt="SciPy"/>
+<img src="https://img.shields.io/badge/FFT-0D1117?style=flat" alt="FFT"/>
+<img src="https://img.shields.io/badge/Signal%20Processing-0D1117?style=flat" alt="Signal Processing"/>
 
 </td></tr>
 <tr><td>
@@ -100,14 +124,24 @@ I solve DSA problems in **C++** (640+ on LeetCode), think in system design, and 
 
 - Built responsive web interfaces and completed practical front-end development assignments
 
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css&logoColor=white" alt="CSS"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/>
+
 </td></tr>
 </table>
 
-## `04` Featured Projects
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="32" align="top" alt=""/> Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-hireheaven-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-hireheaven-light.svg"/>
+  <img width="100%" alt="HireHeaven: resume scanned by AI, ATS score, shortlisted" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-hireheaven-dark.svg"/>
+</picture>
 
 ### HireHeaven · *flagship*
 **AI-powered recruitment platform** on 5 Dockerized microservices
@@ -118,12 +152,25 @@ I solve DSA problems in **C++** (640+ on LeetCode), think in system design, and 
 - Async email via **Upstash QStash + Brevo**
 - *In testing:* automated code grading, interview-scheduling emails
 
-`Next.js` `TypeScript` `Node.js` `Express` `PostgreSQL` `Redis` `Docker` `Gemini AI`
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Gemini%20AI-8E75B2?style=flat&logo=googlegemini&logoColor=white" alt="Gemini AI"/>
 
 [**Code**](https://github.com/sumitDev11/HireHaven) · [**Live demo**](https://hire-haven-ten.vercel.app)
 
 </td>
 <td width="50%" valign="top">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-farelens-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-farelens-light.svg"/>
+  <img width="100%" alt="FareLens: price history and XGBoost forecast with SHAP factors" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-farelens-dark.svg"/>
+</picture>
 
 ### FareLens
 **Intelligent airfare prediction & monitoring** (built at AAI)
@@ -133,7 +180,14 @@ I solve DSA problems in **C++** (640+ on LeetCode), think in system design, and 
 - Historical price analysis, watchlists, automated price alerts
 - JWT auth, REST APIs, scheduled background jobs, React + Redux dashboard
 
-`Python` `FastAPI` `XGBoost` `SHAP` `React` `Redux` `PostgreSQL` `Supabase`
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat" alt="XGBoost"/>
+<img src="https://img.shields.io/badge/SHAP-8A2BE2?style=flat" alt="SHAP"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white" alt="Redux"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" alt="Supabase"/>
 
 [**Code**](https://github.com/sumitDev11/FareLens)
 
@@ -141,6 +195,12 @@ I solve DSA problems in **C++** (640+ on LeetCode), think in system design, and 
 </tr>
 <tr>
 <td width="50%" valign="top">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-npms-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-npms-light.svg"/>
+  <img width="100%" alt="NPMS: monitoring dashboard and API-gateway microservices" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-npms-dark.svg"/>
+</picture>
 
 ### NPMS: NICSI Project Monitoring System
 **Enterprise project monitoring for government workflows**
@@ -150,12 +210,25 @@ I solve DSA problems in **C++** (640+ on LeetCode), think in system design, and 
 - Budget vs. received analysis, notifications, dashboards
 - Modular microservices behind a Spring Cloud Gateway
 
-`Java` `Spring Boot` `Spring Cloud Gateway` `PostgreSQL` `Redis` `RabbitMQ` `Next.js` `MUI`
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white" alt="Spring Boot"/>
+<img src="https://img.shields.io/badge/Spring%20Cloud%20Gateway-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Cloud Gateway"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis"/>
+<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white" alt="RabbitMQ"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+<img src="https://img.shields.io/badge/MUI-007FFF?style=flat&logo=mui&logoColor=white" alt="MUI"/>
 
 *Internal government project: architecture and general contributions only.*
 
 </td>
 <td width="50%" valign="top">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-magnetic-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-magnetic-light.svg"/>
+  <img width="100%" alt="Magnetic Analyzer: sensor signal transformed by FFT into a spectrum" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-magnetic-dark.svg"/>
+</picture>
 
 ### Magnetic Analyzer Tool
 **Scientific computing desktop app** (built at DRDO)
@@ -167,7 +240,10 @@ I solve DSA problems in **C++** (640+ on LeetCode), think in system design, and 
 | Field & sensitivity | Magnetic estimation |
 | Live plots · CSV | Real-time view, export |
 
-`Python` `PyQt5` `NumPy` `SciPy`
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/PyQt5-41CD52?style=flat&logo=qt&logoColor=white" alt="PyQt5"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white" alt="SciPy"/>
 
 [**Code**](https://github.com/sumitDev11/Magnetic-Analyzer-Tool)
 
@@ -176,20 +252,38 @@ I solve DSA problems in **C++** (640+ on LeetCode), think in system design, and 
 <tr>
 <td width="50%" valign="top">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-mockmate-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-mockmate-light.svg"/>
+  <img width="100%" alt="MockMate AI: AI interviewer question, voice answer, AI feedback" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-mockmate-dark.svg"/>
+</picture>
+
 ### MockMate AI
 **GenAI mock-interview platform**: role-based technical and HR interview practice with Gemini-generated questions and feedback.
 
-`Next.js` `Gemini AI` `Clerk` `Vercel`
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+<img src="https://img.shields.io/badge/Gemini%20AI-8E75B2?style=flat&logo=googlegemini&logoColor=white" alt="Gemini AI"/>
+<img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat&logo=clerk&logoColor=white" alt="Clerk"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" alt="Vercel"/>
 
 [**Code**](https://github.com/sumitDev11/MockMate-AI) · [**Live demo**](https://mock-mate-ai-yea6.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-heart-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-heart-light.svg"/>
+  <img width="100%" alt="Heart Disease Predictor: ECG trace and decision tree" src="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/proj-heart-dark.svg"/>
+</picture>
+
 ### Heart Disease Predictor
 **ML risk-prediction app**: Decision Tree on health parameters, F1 0.97 on the test set. *Experimental, not a medical diagnostic.*
 
-`Python` `Pandas` `scikit-learn` `Streamlit`
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit"/>
 
 [**Code**](https://github.com/sumitDev11/-Heart-Disease-Predictor)
 
@@ -199,7 +293,7 @@ I solve DSA problems in **C++** (640+ on LeetCode), think in system design, and 
 
 **More on GitHub:** [Deep Packet Analyzer](https://github.com/sumitDev11/Deep-Packet-Analyzer) · [DPI Engine (C++)](https://github.com/sumitDev11/DPI-Engine-) · [Cognitia](https://github.com/sumitDev11/Cognitia) · [Portfolio](https://github.com/sumitDev11/My-Portfolio) ([live](https://sumitkumar-website.vercel.app/))
 
-## `05` System Architecture
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Card%20Index%20Dividers.png" width="32" align="top" alt=""/> System Architecture
 
 <details>
 <summary><b>HireHeaven: five-service recruitment backend</b></summary>
@@ -248,7 +342,7 @@ flowchart LR
 
 </details>
 
-## `06` Technical Skills
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="32" align="top" alt=""/> Technical Skills
 
 <div align="center">
 
@@ -274,7 +368,7 @@ flowchart LR
 | **Testing** | pytest, Postman, Playwright |
 | **Concepts** | Microservices, system design, REST & secure API design, event-driven & async processing, caching, rate limiting, OOP, DSA |
 
-## `07` Coding & Problem Solving
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="32" align="top" alt=""/> Coding & Problem Solving
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitDev11/sumitDev11/main/assets/stats-dark.svg"/>
@@ -286,7 +380,7 @@ flowchart LR
 - **119-day** max streak · 267 active days · **100-Day DSA Challenge** (Jul–Oct 2025) · Striver's SDE Sheet
 - Topics: arrays, strings, linked lists, trees, graphs, recursion & backtracking, DP, greedy, binary search, hashing, sliding window, two pointers
 
-## `08` Education
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Graduation%20Cap.png" width="32" align="top" alt=""/> Education
 
 **Guru Tegh Bahadur 4th Centenary Engineering College · GGSIPU, Delhi**<br/>
 B.Tech, Computer Science & Engineering · `2023 – 2027` · **CGPA 8.2 / 10**
@@ -306,23 +400,23 @@ B.Tech, Computer Science & Engineering · `2023 – 2027` · **CGPA 8.2 / 10**
 
 </details>
 
-## `09` Achievements & Certifications
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="32" align="top" alt=""/> Achievements & Certifications
 
 | | |
 |---|---|
 | **Government internships** | DRDO, Airports Authority of India, MeitY-NICSI |
-| **NICSI selection** | Selected from **1,517** applicants |
+| **NICSI selection** | One of the **top 10 students selected across India** |
 | **Hack Arena · IIIT Delhi** | **Top 10** among 100+ teams |
 | **LeetCode** | **640+** problems solved in C++ · 119-day streak |
 | **Oracle** | Certified Foundations Associate: **Agentic AI** (Aug 2026) |
 | **IBM SkillsBuild** | Front-End Web Development (2025) |
 | **AWS** | Solutions Architecture Job Simulation (2025) |
 
-## `10` Leadership
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Crown.png" width="32" align="top" alt=""/> Leadership
 
 **Training & Placement Coordinator · GTB4CEC**: coordinating placement and internship activities, sharing opportunities with students and supporting communication between students and the placement cell.
 
-## `11` Creativity & Innovation
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" width="32" align="top" alt=""/> Creativity & Innovation
 
 <table>
 <tr>
@@ -337,7 +431,7 @@ B.Tech, Computer Science & Engineering · `2023 – 2027` · **CGPA 8.2 / 10**
 </tr>
 </table>
 
-## `12` Engineering Philosophy
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="32" align="top" alt=""/> Engineering Philosophy
 
 ```yaml
 engineering_philosophy:
@@ -352,7 +446,7 @@ engineering_philosophy:
   mission: "Build technology that solves real-world problems."
 ```
 
-## `13` Current Focus
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Bullseye.png" width="32" align="top" alt=""/> Current Focus
 
 ```yaml
 currently:
@@ -362,7 +456,7 @@ currently:
   open_to:   [Software Engineer, Full-Stack Developer, AI/ML Engineer, Graduate Engineer Trainee]
 ```
 
-## `14` Contribution Activity
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" width="32" align="top" alt=""/> Contribution Activity
 
 <div align="center">
 <picture>
@@ -372,7 +466,7 @@ currently:
 </picture>
 </div>
 
-## `15` Contact & Collaboration
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="32" align="top" alt=""/> Contact & Collaboration
 
 | | |
 |---|---|
