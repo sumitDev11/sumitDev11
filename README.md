@@ -8,7 +8,7 @@
 <table align="center">
 <tr>
 <td align="center" width="40%">
-  <img src="./assets/avatar.svg" width="240" alt="Sumit Kumar"/>
+  <img src="./assets/avatar.svg" width="270" alt="Sumit Kumar"/>
 </td>
 <td width="60%">
 
